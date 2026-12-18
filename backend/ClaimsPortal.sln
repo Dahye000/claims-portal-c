@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{274AD9A7-2C14-445C-860A-694A5AEE0AA9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClaimsPortal.Api", "src\ClaimsPortal.Api\ClaimsPortal.Api.csproj", "{C8AE9C12-95AC-49AB-9007-D537C85F4157}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClaimsPortal.Core", "src\ClaimsPortal.Core\ClaimsPortal.Core.csproj", "{02A070D0-D288-4BC8-9CFD-5C10BA21B864}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClaimsPortal.Infrastructure", "src\ClaimsPortal.Infrastructure\ClaimsPortal.Infrastructure.csproj", "{4EA9F6D2-2DB1-4EBA-9782-C2C83F0B8A5C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{962415E4-7E1C-4FB3-B431-3E024F3344CD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClaimsPortal.Tests", "tests\ClaimsPortal.Tests\ClaimsPortal.Tests.csproj", "{E1F999F2-660C-43EC-BF5B-1C5F2CD3D29E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C8AE9C12-95AC-49AB-9007-D537C85F4157}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8AE9C12-95AC-49AB-9007-D537C85F4157}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8AE9C12-95AC-49AB-9007-D537C85F4157}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8AE9C12-95AC-49AB-9007-D537C85F4157}.Release|Any CPU.Build.0 = Release|Any CPU
+		{02A070D0-D288-4BC8-9CFD-5C10BA21B864}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02A070D0-D288-4BC8-9CFD-5C10BA21B864}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02A070D0-D288-4BC8-9CFD-5C10BA21B864}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02A070D0-D288-4BC8-9CFD-5C10BA21B864}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4EA9F6D2-2DB1-4EBA-9782-C2C83F0B8A5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4EA9F6D2-2DB1-4EBA-9782-C2C83F0B8A5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4EA9F6D2-2DB1-4EBA-9782-C2C83F0B8A5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4EA9F6D2-2DB1-4EBA-9782-C2C83F0B8A5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E1F999F2-660C-43EC-BF5B-1C5F2CD3D29E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1F999F2-660C-43EC-BF5B-1C5F2CD3D29E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1F999F2-660C-43EC-BF5B-1C5F2CD3D29E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1F999F2-660C-43EC-BF5B-1C5F2CD3D29E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C8AE9C12-95AC-49AB-9007-D537C85F4157} = {274AD9A7-2C14-445C-860A-694A5AEE0AA9}
+		{02A070D0-D288-4BC8-9CFD-5C10BA21B864} = {274AD9A7-2C14-445C-860A-694A5AEE0AA9}
+		{4EA9F6D2-2DB1-4EBA-9782-C2C83F0B8A5C} = {274AD9A7-2C14-445C-860A-694A5AEE0AA9}
+		{E1F999F2-660C-43EC-BF5B-1C5F2CD3D29E} = {962415E4-7E1C-4FB3-B431-3E024F3344CD}
+	EndGlobalSection
+EndGlobal

@@ -1,4 +1,35 @@
 @host = http://localhost:5080
 
 GET {{host}}/api/health
-Accept: application/json
+
+###
+# 청구 접수
+POST {{host}}/api/claims
+Content-Type: application/json
+
+{
+  "policyNumber": "POL-1001",
+  "description": "Rear bumper damage",
+  "claimedAmount": 1500
+}
+
+###
+GET {{host}}/api/claims?status=Submitted
+
+###
+POST {{host}}/api/claims/1/review
+
+###
+POST {{host}}/api/claims/1/approve
+Content-Type: application/json
+
+{ "approvedAmount": 1200 }
+
+###
+POST {{host}}/api/claims/1/reject
+Content-Type: application/json
+
+{ "reason": "Policy expired" }
+
+###
+POST {{host}}/api/claims/1/pay
